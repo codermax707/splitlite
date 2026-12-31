@@ -66,19 +66,19 @@ def simplify_debts(balances):
 if __name__ == "__main__" : 
      sample_expenses = [
          {
-            "desrciption" : " Maggie & Chai ",
+            "description" : " Maggie & Chai ",
             "payer" : "Aman",
             "amount": 300,
             "participants" : ["Aman", "Riya", " kabir"],
          },
          {
-            "desrciption" : " Cold Cofee ",
+            "description" : " Cold Cofee ",
             "payer" : "Riya",
             "amount": 210,
              "participants" : ["Aman", "Riya", " kabir"],
         },
         {
-            "desrciption" : " Softiee  ",
+            "description" : " Softiee  ",
             "payer" : "kabir",
             "amount": 150,
             "participants" : ["Aman", " kabir"],

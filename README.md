@@ -4,6 +4,8 @@ A simple group expense splitter built using Python and Streamlit.
 
 SplitLite helps a group keep track of shared expenses, calculate who owes money to whom, and simplify group payments so that fewer transactions are needed.
 
+## Live Demo 
+Click - https://splitlite.streamlit.app/
 
 ## Features
 

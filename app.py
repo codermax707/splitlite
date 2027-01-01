@@ -46,7 +46,7 @@ with st.sidebar:
     if st.button("Load Demo Trip" , use_container_width=True) :
         save_expenses(DEMO_EXPENSES)
         st.rerun()
-    if st.button("Clear All Epenses", use_container_width=True):
+    if st.button("Clear All Expenses", use_container_width=True):
         save_expenses([])
         st.rerun()
     st.divider()
